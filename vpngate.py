@@ -69,6 +69,9 @@ PLACEHOLDER_MARKERS = ("你的", "YOUR_", "YOUR-", "example.com", "yourdomain")
 # 20 个三网优选域名（443）+ 10 个高稳 8443 端口变体；运行前由 Runner 直接做真 CF 探活过滤（零 Worker 额度）
 DEFAULT_EDGE_HOSTS = [
     # 443 优选域名（20 个三网优化核心池）
+    "172.64.151.134:443"
+    "104.18.39.209:443"
+    "104.18.41.99:443"
     "www.ox.ac.uk:443",
     "mfa.gov.ua:443",
     "saas.sin.fan:443",
@@ -85,6 +88,7 @@ DEFAULT_EDGE_HOSTS = [
     "www.csgo.com:443",
     "ip.sb:443",
     # 8443 优选域名（与 443 交替分配，降低单端口拥堵与封锁风险）
+    "www.ox.ac.uk:8443",
     "saas.sin.fan:8443",
     "cf.090227.xyz:8443",
     "cloudflare.182682.xyz:8443",
